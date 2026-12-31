@@ -1,6 +1,9 @@
 scopes:
   source:
     manual:
+    barrier_files:
+      include:
+        - '**/*'
 queue_rules:
   - name: default
     queue_conditions:
