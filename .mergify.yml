@@ -4,5 +4,4 @@ scopes:
 queue_rules:
   - name: default
     queue_conditions:
-      - scopes-available
       - scope = saldirgan
